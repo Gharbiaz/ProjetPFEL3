@@ -8,14 +8,6 @@ from .models import *
 def home(request):
     return render(request, 'home.html')
 
-
-
-
-
-   
-
-
-
 def loginPage(request):
     if request.method == 'POST':
        username = request.POST.get('username')
